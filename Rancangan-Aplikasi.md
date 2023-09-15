@@ -20,7 +20,6 @@ mindmap
         Periode Proposal
       Mahasiswa
         Detail Mahasiswa
-        ::icon(fa fa-book)
         CRUD Prestasi
       Proposal dan LPJ
         Verifikasi RKT
