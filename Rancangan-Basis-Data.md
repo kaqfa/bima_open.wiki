@@ -28,4 +28,15 @@ erDiagram
     Kegiatan ||--|{ Panitia : memiliki
     Mahasiswa ||--|{ Panitia : menjadi
     Panitia ||--|{ Acara : menjalankan
+    Users {
+        varchar username
+        varchar password
+        varchar fullname
+        varchar email
+        int group_id FK
+    }
+    Groups {
+        varchar name
+        varchar description
+    }
 ```
