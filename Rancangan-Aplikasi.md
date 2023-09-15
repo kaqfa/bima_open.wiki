@@ -21,14 +21,14 @@ mindmap
       Mahasiswa
         Detail Mahasiswa
         ::icon(fa fa-book)
-        CRUD Prestasi Mahasiswa
+        CRUD Prestasi
       Proposal dan LPJ
-        Verifikasi Rencana Kegiatan Tahunan
+        Verifikasi RKT
         Verifikasi Proposal
         Verifikasi LPJ
     Ormawa
       Data Kepengurusan
-      Rencana Kegiatan Tahunan
+      RKT
       Proposal
-      Laporan Pertanggung Jawaban
+      LPJ
 ```
