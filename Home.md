@@ -1,1 +1,3 @@
-Welcome to the bima_open wiki!
+## Aplikasi BIMA Online versi Open Source
+
+Mari berkontribusi untuk kenyamanan bersama
