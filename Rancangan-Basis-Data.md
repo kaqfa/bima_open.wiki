@@ -5,7 +5,7 @@ Rancangan basis data aplikasi BIMA Online:
 title: Basis Data BIMA Online
 ---
 erDiagram
-    Users ||--|{ Groups : masuk dalam
+    Users ||--|{ Groups : menjadi
     Groups ||--|{ Privilleges : memiliki
     CUSTOMER }|..|{ DELIVERY-ADDRESS : uses
 ```
