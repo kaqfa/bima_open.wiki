@@ -11,7 +11,7 @@ erDiagram
     Users ||--|{ Penggumuman : posting
     Users ||--|{ Sambutan : posting
     Users ||--|{ Periode : setting
-    Users ||--|{ Level : setting
+    Users ||--|{ Organisasi : setting
     Level ||--|{ Organisasi : meliputi
     Organisasi ||--|{ Kepengurusan : memiliki
     Periode ||--|{ Kepengurusan : masa
